@@ -20,5 +20,5 @@
 - **docs.rs** — https://docs.rs/g1-rules-drill/latest/g1_rules_drill/
 
 ## Kit Ready (Browser Submissions)
-All 14 browser kits are prepared in `/workspace/softrank/dec28-batch/builds/practiceg1test/browser-kits/`:
+All 14 browser kits are prepared locally and listed in the site's browser-kits INDEX.md:
 GitLab, Bitbucket, Codeberg, SourceForge, Packagist, VS Code Marketplace, Open VSX, Context7, Firefox Add-ons, Edge Add-ons, Chrome Web Store (theme), Amazon Appstore (signed APK), Product Hunt, Peerlist.
