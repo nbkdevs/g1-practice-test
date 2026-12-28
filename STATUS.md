@@ -38,7 +38,7 @@
 - **ecosyste.ms** — not logged: the package page still shows the 0.0.0-stage placeholder and no site link.
 
 ## Pending Review
-- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/ontario-road-signs-trainer/ — Pending Review. Fixed version 1.0.1 ready to submit.
+- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/ontario-road-signs-trainer/ — Pending Review. Version 1.0.1 submitted.
 - **Product Hunt** — https://www.producthunt.com/products/g1-practice-test?launch=g1-practice-test — Pending Review. Scheduled for Dec 29, 2026 at 1:01 PM PKT.
 
 ## Kit Ready (Browser Submissions)
