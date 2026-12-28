@@ -4,7 +4,7 @@
 - **Tracking Sheet:** https://docs.google.com/spreadsheets/d/1NbcpAGkO6swBV6QqMTfJa73H0urNHdqUTKTQ1VfhsaE/edit
 - **Last Updated:** 2026-12-28 (PKT)
 
-## Live Platforms (16)
+## Live Platforms (17)
 1. **GitHub** — https://github.com/nbkdevs/g1-practice-test (also `nbkdevs/ontario-road-signs-trainer`, `nbkdevs/g1-rules-drill`, `nbkdevs/g1-mock-exam` `v1.0.0`, `nbkdevs/g1-study-planner`)
 2. **npm** — https://www.npmjs.com/package/g1-practice-test (`g1-practice-test@1.0.0`) -> https://practiceg1test.com/
 3. **PyPI** — https://pypi.org/project/g1-practice-test/ (`g1-practice-test 1.0.0`) -> https://practiceg1test.com/
@@ -22,6 +22,7 @@
 14. **Bitbucket** — https://bitbucket.org/nbkdevs/g1-mock-exam -> https://practiceg1test.com/g1-mock-test/
 15. **Codeberg** — https://codeberg.org/nbkdevs/ontario-road-signs-trainer -> https://practiceg1test.com/g1-road-signs-test/
 16. **SourceForge** — https://sourceforge.net/projects/g1-study-planner/ -> https://practiceg1test.com/
+17. **Peerlist** — https://peerlist.io/nbkdevs/project/g1-practice-test -> https://practiceg1test.com/
 
 ## Live, no site link
 - **Context7** — https://context7.com/nbkdevs/g1-study-planner (Link Type: No site link)
@@ -36,5 +37,9 @@
 - **deps.dev** — https://deps.dev/npm/g1-practice-test/1.0.0 -> https://practiceg1test.com/
 - **ecosyste.ms** — not logged: the package page still shows the 0.0.0-stage placeholder and no site link.
 
+## Pending Review
+- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/ontario-road-signs-trainer/ — Pending Review. Fixed version 1.0.1 ready to submit.
+- **Product Hunt** — https://www.producthunt.com/products/g1-practice-test?launch=g1-practice-test — Pending Review. Scheduled for Dec 29, 2026 at 1:01 PM PKT.
+
 ## Kit Ready (Browser Submissions)
-Still prepared locally and listed in the site's browser-kits INDEX.md: Open VSX, Firefox Add-ons, Edge Add-ons, Chrome Web Store (theme), Amazon Appstore (signed APK), Product Hunt, Peerlist.
+Still prepared locally and listed in the site's browser-kits INDEX.md: Open VSX (On Hold), Edge Add-ons, Chrome Web Store (theme), Amazon Appstore (signed APK).
