@@ -1,0 +1,16 @@
+{
+  "name": "g1-practice-test",
+  "version": "1.0.0",
+  "description": "Build and score Ontario G1-style practice tests (20 road signs + 20 rules of the road) from an original 120-question bank, with section scores against the 80% mark and explanations.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "bin": { "g1-practice-test": "bin/cli.js" },
+  "files": ["lib", "bin", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/core.test.js" },
+  "keywords": ["g1", "g1-practice-test", "ontario", "driving-test", "road-signs", "quiz", "practice-test"],
+  "author": "G1 Practice Test",
+  "license": "MIT",
+  "homepage": "https://practiceg1test.com/",
+  "repository": { "type": "git", "url": "git+https://github.com/nbkdevs/g1-practice-test.git" },
+  "engines": { "node": ">=18" }
+}
