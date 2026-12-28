@@ -44,4 +44,7 @@
 - **Amazon Appstore** — Pending Review. Submitted to Amazon; ASIN not assigned yet
 
 ## Kit Ready (Browser Submissions)
-Still prepared locally and listed in the site's browser-kits INDEX.md: Open VSX (On Hold), Chrome Web Store (theme).
+Still prepared locally and listed in the site's browser-kits INDEX.md: Open VSX (On Hold).
+
+## Skipped
+- **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
