@@ -39,9 +39,11 @@
 
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/ontario-road-signs-trainer/ — Pending Review. Version 1.0.1 submitted.
-- **Product Hunt** — https://www.producthunt.com/products/g1-practice-test?launch=g1-practice-test — Pending Review. Scheduled for Dec 29, 2026 at 1:01 PM PKT.
-- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/onmlabdgbdohbjligjmibkjecococcbe — Pending Review. Privacy link to /privacy/; public URL works after approval
-- **Amazon Appstore** — Pending Review. Submitted to Amazon; ASIN not assigned yet
+
+## Newly live
+- **Product Hunt** — https://www.producthunt.com/products/g1-practice-test?launch=g1-practice-test — Live (verified Dec 31, 2026). Scheduled for Dec 29, 2026 at 1:01 PM PKT.
+- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/onmlabdgbdohbjligjmibkjecococcbe — Live (verified Dec 31, 2026). Privacy link to /privacy/; public URL works after approval
+- **Amazon Appstore** — Ontario Road Signs Trainer — https://www.amazon.com/dp/B0HY3D4GFD — Live (verified Dec 31, 2026).
 
 ## Kit Ready (Browser Submissions)
 Still prepared locally and listed in the site's browser-kits INDEX.md: Open VSX (On Hold).
